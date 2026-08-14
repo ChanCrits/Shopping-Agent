@@ -1,0 +1,7 @@
+{
+  "name": "Shopping Agent",
+  "description": "Intelligent AI shopping assistant for discovering products, comparing prices, finding deals, analyzing product images, and managing smart baskets.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
